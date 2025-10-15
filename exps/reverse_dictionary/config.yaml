@@ -1,0 +1,16 @@
+# --------------------------------------------------------------------------------
+# * template configuration
+# --------------------------------------------------------------------------------
+t_desc: "⇒"
+t_nl_desc: "can be referred to as"
+# t_nl_desc: "can be called as"
+# t_nl_desc: "is a potential definition for the word"
+# t_nl_desc: "can be called a"
+
+# description to word, support and query template
+d2w_s_template: "$description ${t_desc} $word"
+d2w_q_template: "$description"
+ld2w_s_template: "$description ${t_nl_desc} $word"
+ld2w_q_template: "$description"
+w2w_s_template: "$word ${t_desc} $word"
+w2w_q_template: "$word"

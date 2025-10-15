@@ -1,0 +1,5 @@
+# openbookqa
+openbookqa_corpus_file:
+  train: "train.jsonl"
+  dev: "dev.jsonl"
+  test: "test.jsonl"

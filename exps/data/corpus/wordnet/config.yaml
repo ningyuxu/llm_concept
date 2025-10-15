@@ -1,0 +1,3 @@
+# wordnet
+wordnet_corpus_file: "wordnet_corpus.json"
+wordnet_corpus_augmented_file: "wordnet_corpus_augmented.json"

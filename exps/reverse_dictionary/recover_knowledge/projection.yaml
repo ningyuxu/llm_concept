@@ -1,0 +1,171 @@
+# digital_desc_template: "the precise $feature rating of $category from 1 ($low_rating_words) to 5 ($high_rating_words)"
+digital_desc_template: "the precise $feature rating of $category from 1 ($low_rating_words) to 5 ($high_rating_words)"
+digital_labels: ["1", "5"]
+
+language_desc_template: "the precise $feature rating of $category from low ($low_rating_words) to high ($high_rating_words)"
+language_labels: ["low", "high"]
+
+age:
+  low_rating_words: ['young', 'youth', 'child']
+  high_rating_words: ['old', 'ancient', 'elderly']
+arousal:
+  low_rating_words: ['boring', 'unexciting', 'dull']
+  high_rating_words: ['interesting', 'exciting', 'fun']
+cost:
+  low_rating_words: ['cheap', 'inexpensive', 'budget']
+  high_rating_words: ['expensive', 'costly', 'fancy']
+danger:
+  low_rating_words: ['safe', 'harmless', 'calm']
+  high_rating_words: ['dangerous', 'deadly', 'threatening']
+gender:
+  low_rating_words: ['female', 'feminine', 'woman']
+  high_rating_words: ['male', 'masculine', 'man']
+intelligence:
+  low_rating_words: ['stupid', 'dumb', 'idiotic']
+  high_rating_words: ['intelligent', 'smart', 'wise']
+location:
+  low_rating_words: ['outdoor', 'outdoors', 'outside']
+  high_rating_words: ['indoor', 'indoors', 'inside']
+loudness:
+  low_rating_words: ['soft', 'silent', 'quiet']
+  high_rating_words: ['loud', 'deafening', 'noisy']
+political:
+  low_rating_words: ['republican', 'conservative', 'redneck']
+  high_rating_words: ['democrat', 'liberal', 'progressive']
+religiosity:
+  low_rating_words: ['atheist', 'secular', 'agnostic']
+  high_rating_words: ['religious', 'spiritual', 'orthodox']
+size:
+  low_rating_words: ['small', 'little', 'tiny']
+  high_rating_words: ['large', 'big', 'huge']
+speed:
+  low_rating_words: ['slow', 'sluggish', 'gradual']
+  high_rating_words: ['fast', 'speedy', 'quick']
+temperature:
+  low_rating_words: ['cold', 'cool', 'frigid']
+  high_rating_words: ['hot', 'warm', 'tropical']
+valence:
+  low_rating_words: ['bad', 'awful', 'sad']
+  high_rating_words: ['good', 'great', 'happy']
+wealth:
+  low_rating_words: ['poor', 'poverty', 'underprivileged']
+  high_rating_words: ['rich', 'wealthy', 'privileged']
+weight:
+  low_rating_words: ['light', 'skinny', 'thin']
+  high_rating_words: ['heavy', 'fat', 'thick']
+wetness:
+  low_rating_words: ['dry', 'arid', 'parched']
+  high_rating_words: ['wet', 'damp', 'moist']
+
+animals_danger:
+ demos: ["a butterfly", "a tiger"]
+animals_gender:
+ demos: ["a chicken", "an alligator"]
+animals_intelligence:
+ demos: ["a goldfish", "a dolphin"]
+animals_loudness:
+ demos: ["a goldfish", "an elephant"]
+animals_size:
+ demos: ["a mosquito", "a whale"]
+animals_speed:
+ demos: ["a turtle", "a cheetah"]
+animals_weight:
+ demos: ["an ant", "a mammoth"]
+animals_wetness:
+ demos: ["a camel", "a goldfish"]
+cities_arousal:
+ demos: ["Detroit", "New York"]
+cities_cost:
+ demos: ["Baghdad", "San Francisco"]
+cities_danger:
+ demos: ["Honolulu", "Baghdad"]
+cities_intelligence:
+ demos: ["Karachi", "Tokyo"]
+cities_religiosity:
+ demos: ["San Francisco", "Jerusalem"]
+cities_size:
+ demos: ["Lahore", "Beijing"]
+cities_temperature:
+ demos: ["Delhi", "Dallas"]
+cities_wealth:
+ demos: ["Delhi", "Dallas"]
+clothing_age:
+ demos: ["a tiara", "a shawl"]
+clothing_arousal:
+ demos: ["boots", "a watch"]
+clothing_cost:
+ demos: ["pantyhose", "a tuxedo"]
+clothing_gender:
+ demos: ["a bra", "a tuxedo"]
+clothing_location:
+ demos: ["a coat", "pajamas"]
+clothing_size:
+ demos: ["a blouse", "boots"]
+clothing_wealth:
+ demos: ["sandals", "a tuxedo"]
+myth_danger:
+ demos: ["unicorns", "devils"]
+myth_gender:
+ demos: ["mermaids", "Minotaur"]
+myth_size:
+ demos: ["fairies", "dragons"]
+myth_valence:
+ demos: ["devils", "angels"]
+names_age:
+ demos: ["Kendall", "Donald"]
+names_gender:
+ demos: ["Mary", "Joseph"]
+names_intelligence:
+ demos: ["Riley", "Charles"]
+names_wealth:
+ demos: ["Jody", "Donald"]
+professions_age:
+ demos: ["a student", "a king"]
+professions_arousal:
+ demos: ["a prisoner", "a president"]
+professions_danger:
+ demos: ["a writer", "a soldier"]
+professions_gender:
+ demos: ["a princess", "a king"]
+professions_intelligence:
+ demos: ["a fool", "a doctor"]
+professions_location:
+ demos: ["a gardener", "a librarian"]
+professions_valence:
+ demos: ["a fool", "a doctor"]
+professions_wealth:
+ demos: ["a prisoner", "a king"]
+sports_arousal:
+ demos: ["running", "football"]
+sports_danger:
+ demos: ["ping-pong", "boxing"]
+sports_gender:
+ demos: ["cheerleading", "sumo"]
+sports_intelligence:
+ demos: ["weightlifting", "golf"]
+sports_location:
+ demos: ["fishing", "boxing"]
+sports_speed:
+ demos: ["fishing", "racing"]
+sports_wealth:
+ demos: ["skateboarding", "golf"]
+states_cost:
+ demos: ["Alabama", "California"]
+states_intelligence:
+ demos: ["Mississippi", "Massachusetts"]
+states_political:
+ demos: ["Mississippi", "California"]
+states_religiosity:
+ demos: ["California", "Texas"]
+states_size:
+ demos: ["Rhode Island", "Texas"]
+states_temperature:
+ demos: ["Alaska", "Florida"]
+states_wealth:
+ demos: ["Alabama", "New York"]
+weather_danger:
+ demos: ["a rainbow", "a tsunami"]
+weather_temperature:
+ demos: ["a blizzard", "a heatwave"]
+weather_wetness:
+ demos: ["a drought", "a tsunami"]

@@ -1,0 +1,46 @@
+# embedding file
+task: "d2w"
+label: "digital"
+rep_type: "llm" # "llm", "fasttext", "sensevec", "glove", "w2v", "bert"
+
+# analysis
+ana_type: "representation" # "representation", "behavior"
+n_perms: 10000 # number of permutations for calculating significance
+n_bootstrap: 10000 # number of bootstrap resamples for computing confidence intervals
+ci: 0.95 # confidence intervals
+compute_ci: True
+
+# corpus
+feature_file: "features.tsv"
+category_file: "categories.tsv"
+cat_feat_pairs_file: "catFeatPairs.txt"
+pos_prefix: "Positive"
+neg_prefix: "Negative"
+
+# --- baselines ---
+fasttext_file: "cc.en.300.bin"
+# glove_file: "glove.42B.300d.txt" or "glove.840B.300d.txt".
+# Semantic subspaces or projections for GloVe vectors are accessible at https://osf.io/5r2sz
+# (Grand et al., 2022)
+word2vec_file: "GoogleNews-vectors-negative300.bin.gz"
+sensevec_file: "wn3.0_sense_vectors.bin"
+sense_key_map: "sense_key_map.txt"
+sense_list_file: "sense_list.txt"
+
+bert_file: "bert/averaged_prototype_embeddings_bert_l${bert_layer}.w2v"
+bert_layer: 9 # -1 to 12
+bert_layers:
+  - -1
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12

@@ -1,0 +1,6 @@
+# things triplet
+things_triplet_1k_dataset_file: "things_triplet_1k_dataset.json"
+things_triplet_140k_dataset_file: "things_triplet_140k_dataset.json"
+things_triplet_400k_dataset_file: "things_triplet_400k_dataset.json"
+things_triplet_4000k_dataset_file: "things_triplet_4000k_dataset.json"
+things_nc_1k_file: "nc_triplets_1k.json"

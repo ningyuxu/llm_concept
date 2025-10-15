@@ -1,0 +1,19 @@
+# things
+things_corpus_file: "things_concepts.tsv"
+
+# triplets
+things_triplets_1k_file: "triplets_1k.txt"
+things_triplets_140k_file: "triplets_140k.txt"
+things_triplets_400k_file: "triplets_400k.txt"
+things_triplets_4000k_file: "triplets_4000k.txt"
+
+# things gpt description
+things_gpt_desc_file: "things_gpt_description.json"
+things_desc_request_template: 'Provide three definitions of "$word" (referring to "$definition") that vary in linguistic forms, without explicitly including the word itself. Try to be concise.'
+
+# things gpt category description
+category_gpt_desc_file: "things_gpt_category_description.json"
+category_desc_request_template: 'Provide a definition of the category "$category" (e.g., $examples) in a concise manner, without explicitly using the term itself or including any examples.'
+
+# things categories new
+things_plus_category_file: "category53_wideFormat.tsv"

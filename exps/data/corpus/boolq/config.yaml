@@ -1,0 +1,5 @@
+# boolq
+boolq_corpus_file:
+  train: "train.jsonl"
+  dev: "dev.jsonl"
+

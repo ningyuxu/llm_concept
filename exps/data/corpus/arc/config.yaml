@@ -1,0 +1,10 @@
+# arc
+arc_corpus_file:
+  easy:
+    train: "ARC-Easy-Train.jsonl"
+    dev: "ARC-Easy-Dev.jsonl"
+    test: "ARC-Easy-Test.jsonl"
+  challenge:
+    train: "ARC-Challenge-Train.jsonl"
+    dev: "ARC-Challenge-Dev.jsonl"
+    test: "ARC-Challenge-Test.jsonl"

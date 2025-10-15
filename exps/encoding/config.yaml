@@ -1,0 +1,86 @@
+# --- Embedding config ---
+task: "d2w" # "d2w", "w2w"
+corpus: "things"
+s_corpus: "things"
+q_corpus: "things_all"
+n_demos: 24
+
+# --- THINGS dataset config ---
+things_corpus_file: "things_concepts.tsv"
+words_file: "words.txt"
+unique_id_file: "unique_id.txt"
+ws2uid_file: "things_search_uid.json"
+
+# --- Experiment config ---
+rep_type: "llm"
+
+loop_over_runs: True
+n_runs: 1
+run_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+
+loop_over_subs: True
+sub: "01"
+subs:
+  - "01"
+  - "02"
+  - "03"
+
+session: "all"
+
+reg:
+  save_params: False
+  save_predictions: True
+  k_fold: 20
+  train_k_fold: 20
+
+analysis:
+  n_permutations: 10000
+
+sim_reg:
+  dim_reduction: False
+  llm_n_components: 66
+
+var_part:
+  results_path: "var_part_full_lambdas"
+  ortho_model:
+    name: "spose" # "spose", "fasttext", "sensevec", "llm_1demo"
+  dim_reduction: False
+  llm_n_components:
+    spose: 66
+    fasttext: 300
+    sensevec: 300
+  reg_params:
+    - 0.000001
+    - 0.00001
+    - 0.0001
+    - 0.001
+    - 0.01
+    - 0.1
+    - 1
+    - 10
+    - 100
+    - 1000
+    - 10000
+    - 100000
+    - 1000000
+
+# --- MRI data ---
+mri_betas_dir: "betas_vol"
+roi_dir: "rois/category_localizer"
+brain_mask_dir: "brainmasks"
+
+voxel_selection:
+  lmbda: 1.0
+  save_voxel_scores: True
+
+# --- baselines ---
+spose_embs_file: "spose_embedding_66d_sorted.txt"
+fasttext_file: "cc.en.300.bin"
+sensevec_file: "wn3.0_sense_vectors.bin"
+sense_key_map: "sense_key_map.txt"
+sense_list_file: "sense_list.txt"

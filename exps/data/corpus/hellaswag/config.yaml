@@ -1,0 +1,6 @@
+# hellaswag
+hellaswag_corpus_file:
+  train: "train.jsonl"
+  train_labels: "train-labels.lst"
+  dev: "valid.jsonl"
+  dev_labels: "valid-labels.lst"

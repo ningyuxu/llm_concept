@@ -1,0 +1,5 @@
+# winogrande
+winogrande_corpus_file:
+  train: "train_debiased.jsonl"
+  dev: "dev.jsonl"
+  test: "test.jsonl"

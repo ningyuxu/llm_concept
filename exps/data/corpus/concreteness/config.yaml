@@ -1,0 +1,3 @@
+# concreteness
+concreteness_corpus_file: "Concreteness_ratings_Brysbaert_et_al_BRM.txt"
+concrete_lookup_table_file: "concrete_lookup_table_file.json"

@@ -1,0 +1,83 @@
+task: "d2w"
+s_corpus: "things"
+q_corpus: "things_all"
+rep_type: "llm" # "llm", "fasttext", "sensevec", "glove", "w2v", "bert"
+model: "llama3_70b"
+
+things_corpus_file: "things_concepts.tsv"
+
+metric: "spearman" # "spearman", "cosine"
+
+loop_over_runs: True
+n_runs: 0
+run_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+
+demos_list:
+  - 1
+  - 3
+  - 6
+  - 12
+  - 24
+  - 48
+  - 72
+
+# --- baselines ---
+spose_embs_file: "spose_embedding_66d_sorted.txt"
+fasttext_file: "cc.en.300.bin"
+glove_file: "glove.840B.300d.txt" # "glove.840B.300d.txt", "glove.42B.300d.txt"
+word2vec_file: "GoogleNews-vectors-negative300.bin.gz"
+sensevec_file: "wn3.0_sense_vectors.bin"
+sense_key_map: "sense_key_map.txt"
+sense_list_file: "sense_list.txt"
+bert_file: "bert/averaged_prototype_embeddings_bert_l${bert_layer}.w2v"
+bert_layer: 12 # -1 to 12
+bert_layers:
+  - -1
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+
+# --- similarity task ---
+simlex_999_file: "simlex999/SimLex-999.txt"
+mturk_771_file: "mturk771/EN-MTurk-771.txt"
+
+# --- similarity structure ---
+triplet_file: "triplet_dataset/validationset.txt"
+# triplet_nc_file: "triplet_dataset/testset3.txt"
+words_file: "words.txt"
+unique_id_file: "unique_id.txt"
+ws2uid_file: "things_search_uid.json"
+
+# --- categorization ---
+cat_method:
+  - "prototype"
+  - "exemplar"
+  - "relation"
+category_file:
+  things: "category_mat.csv"
+  thingsplus: "category53_wideFormat.tsv"
+cat_dataset: "thingsplus" # "things", "thingsplus"
+category_emb_dir:
+  things: "things_category"
+  thingsplus: "things_plus_category"
+
+# --- error analysis ---
+spose_label_file: "labels_short.txt"
+n_permutations: 10000
+batch_size: 2048
+save_triplet_results: False

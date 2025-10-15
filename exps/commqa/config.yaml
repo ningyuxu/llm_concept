@@ -1,0 +1,21 @@
+# ARC template
+arc_s_template: "Question: $question\nAnswer: $answer"
+arc_q_template: "Question: $question\nAnswer:"
+# HellaSwag template
+hellaswag_s_template: "Question: $context\nAnswer: $answer"
+hellaswag_q_template: "Question: $context\nAnswer:"
+# PIQA template
+piqa_s_template: "Goal: $question\nAnswer: $answer"
+piqa_q_template: "Goal: $question\nAnswer:"
+# OpenbookQA template
+obqa_s_template: "Question: $question\nAnswer: $answer"
+obqa_q_template: "Question: $question\nAnswer:"
+# BoolQ template
+boolq_s_template: "$context\nQuestion: $question\nAnswer: $answer"
+boolq_q_template: "$context\nQuestion: $question\nAnswer:"
+# CommonSenseQA template
+csqa_s_template: "Question: $question\nAnswer: $answer"
+csqa_q_template: "Question: $question\nAnswer:"
+# Winogrande template
+winogrande_s_template: "$question $answer"
+winogrande_q_template: "$question"

@@ -1,0 +1,4 @@
+# age of acquisition corpus config
+aoa_corpus_file: "13428_2013_348_MOESM1_ESM.tsv"
+aoa_lookup_table_file: "aoa_lookup_table_file.json"
+

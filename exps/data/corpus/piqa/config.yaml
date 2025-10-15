@@ -1,0 +1,6 @@
+# piqa
+piqa_corpus_file:
+  train: "train.jsonl"
+  train_labels: "train-labels.lst"
+  dev: "dev.jsonl"
+  dev_labels: "dev-labels.lst"

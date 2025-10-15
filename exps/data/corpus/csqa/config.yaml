@@ -1,0 +1,5 @@
+# csqa
+csqa_corpus_file:
+  train: "train_rand_split.jsonl"
+  dev: "dev_rand_split.jsonl"
+  test: "test_rand_split_no_answers.jsonl"
